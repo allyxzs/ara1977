@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="458" viewBox="0 0 720 458">
+<rect width="720" height="458" fill="#0b0f17"/>
+<text x="24" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8edf5">Juice yield (ml per kg)</text>
+<text x="24" y="78" font-family="sans-serif" font-size="15" fill="#9fb0c7">orange</text>
+<rect x="190" y="56" width="440" height="34" rx="8" fill="#facc15"/>
+<text x="640" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">420</text>
+<text x="24" y="126" font-family="sans-serif" font-size="15" fill="#9fb0c7">grapefruit</text>
+<rect x="190" y="104" width="398.1" height="34" rx="8" fill="#facc15"/>
+<text x="598.1" y="126" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">380</text>
+<text x="24" y="174" font-family="sans-serif" font-size="15" fill="#9fb0c7">tangerine</text>
+<rect x="190" y="152" width="377.1" height="34" rx="8" fill="#facc15"/>
+<text x="577.1" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">360</text>
+<text x="24" y="222" font-family="sans-serif" font-size="15" fill="#9fb0c7">lemon</text>
+<rect x="190" y="200" width="366.7" height="34" rx="8" fill="#facc15"/>
+<text x="566.7" y="222" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">350</text>
+<text x="24" y="270" font-family="sans-serif" font-size="15" fill="#9fb0c7">lime</text>
+<rect x="190" y="248" width="335.2" height="34" rx="8" fill="#facc15"/>
+<text x="535.2" y="270" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">320</text>
+<text x="24" y="318" font-family="sans-serif" font-size="15" fill="#9fb0c7">pomelo</text>
+<rect x="190" y="296" width="314.3" height="34" rx="8" fill="#facc15"/>
+<text x="514.3" y="318" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">300</text>
+<text x="24" y="366" font-family="sans-serif" font-size="15" fill="#9fb0c7">bergamot</text>
+<rect x="190" y="344" width="209.5" height="34" rx="8" fill="#facc15"/>
+<text x="409.5" y="366" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">200</text>
+<text x="24" y="414" font-family="sans-serif" font-size="15" fill="#9fb0c7">yuzu</text>
+<rect x="190" y="392" width="188.6" height="34" rx="8" fill="#facc15"/>
+<text x="388.6" y="414" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">180</text>
+</svg>
